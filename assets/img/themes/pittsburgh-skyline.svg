@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice">
+  <!-- Downtown, the three gold suspension bridges, Mount Washington and the incline. Bottom band of the CHI 2027 hero. Decorative only; referenced from assets/css/style.css. -->
+  <path d="M860 140V98Q960 48 1060 42Q1140 38 1200 32V140Z" fill="rgba(255,255,255,0.06)"/>
+  <path d="M972 108L1080 44" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+  <path d="M1019.1 80.1L1032.9 71.9L1028.3 64.2L1014.5 72.3Z" fill="rgba(251,191,36,0.6)"/>
+  <g fill="#fff" opacity="0.1">
+    <rect x="300" y="86" width="34" height="54"/>
+    <rect x="338" y="68" width="26" height="72"/>
+    <rect x="368" y="94" width="30" height="46"/>
+    <path d="M404 140V58l5-14 5 14 5-18 5 18 5-14 5 14 5-22 5 22 5-14 5 14 5-18 5 18 5-14 5 14V140Z"/>
+    <rect x="480" y="72" width="28" height="68"/>
+    <path d="M514 140V26l6-6h28l6 6V140Z"/>
+    <rect x="560" y="48" width="30" height="92"/>
+    <path d="M596 140V64l14-14 14 14V140Z"/>
+    <rect x="630" y="80" width="36" height="60"/>
+    <rect x="670" y="56" width="24" height="84"/>
+    <rect x="680" y="38" width="4" height="18"/>
+    <rect x="700" y="90" width="40" height="50"/>
+    <rect x="744" y="74" width="28" height="66"/>
+    <rect x="776" y="98" width="44" height="42"/>
+  </g>
+  <rect x="0" y="122" width="1200" height="18" fill="rgba(255,255,255,0.04)"/>
+  <path d="M0 130 Q12.5 127 25 130 T50 130 T75 130 T100 130 T125 130 T150 130 T175 130 T200 130 T225 130 T250 130 T275 130 T300 130 T325 130 T350 130 T375 130 T400 130 T425 130 T450 130 T475 130 T500 130 T525 130 T550 130 T575 130 T600 130 T625 130 T650 130 T675 130 T700 130 T725 130 T750 130 T775 130 T800 130 T825 130 T850 130 T875 130 T900 130 T925 130 T950 130 T975 130 T1000 130 T1025 130 T1050 130 T1075 130 T1100 130 T1125 130 T1150 130 T1175 130 T1200 130" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
+  <path d="M20 118H380" stroke="rgba(251,191,36,0.6)" stroke-width="3"/>
+  <path d="M92 122V82M308 122V82" stroke="rgba(251,191,36,0.65)" stroke-width="3.5"/>
+  <path d="M20 118L92 86Q200 138 308 86L380 118" fill="none" stroke="rgba(251,191,36,0.55)" stroke-width="1.6"/>
+  <path d="M113.6 95.4V118 M135.2 102.6V118 M156.8 107.8V118 M178.4 111V118 M200 112V118 M221.6 111V118 M243.2 107.8V118 M264.8 102.6V118 M286.4 95.4V118 M38 110V118 M56 102V118 M74 94V118 M326 94V118 M344 102V118 M362 110V118" stroke="rgba(251,191,36,0.35)" stroke-width="0.9"/>
+  <path d="M420 118H780" stroke="rgba(251,191,36,0.6)" stroke-width="3"/>
+  <path d="M492 122V82M708 122V82" stroke="rgba(251,191,36,0.65)" stroke-width="3.5"/>
+  <path d="M420 118L492 86Q600 138 708 86L780 118" fill="none" stroke="rgba(251,191,36,0.55)" stroke-width="1.6"/>
+  <path d="M513.6 95.4V118 M535.2 102.6V118 M556.8 107.8V118 M578.4 111V118 M600 112V118 M621.6 111V118 M643.2 107.8V118 M664.8 102.6V118 M686.4 95.4V118 M438 110V118 M456 102V118 M474 94V118 M726 94V118 M744 102V118 M762 110V118" stroke="rgba(251,191,36,0.35)" stroke-width="0.9"/>
+  <path d="M820 118H1180" stroke="rgba(251,191,36,0.6)" stroke-width="3"/>
+  <path d="M892 122V82M1108 122V82" stroke="rgba(251,191,36,0.65)" stroke-width="3.5"/>
+  <path d="M820 118L892 86Q1000 138 1108 86L1180 118" fill="none" stroke="rgba(251,191,36,0.55)" stroke-width="1.6"/>
+  <path d="M913.6 95.4V118 M935.2 102.6V118 M956.8 107.8V118 M978.4 111V118 M1000 112V118 M1021.6 111V118 M1043.2 107.8V118 M1064.8 102.6V118 M1086.4 95.4V118 M838 110V118 M856 102V118 M874 94V118 M1126 94V118 M1144 102V118 M1162 110V118" stroke="rgba(251,191,36,0.35)" stroke-width="0.9"/>
+</svg>

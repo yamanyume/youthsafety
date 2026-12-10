@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice">
+  <!-- Gaia wine lodges, Dom Luis I bridge, rabelo boats on the Douro, Ribeira hillside, Clerigos tower. Bottom band of the ASSETS 2026 hero. Decorative only; referenced from assets/css/style.css. -->
+  <path d="M0 140V92Q120 76 330 100V140Z" fill="rgba(255,255,255,0.06)"/>
+  <path d="M820 140V104Q960 70 1200 56V140Z" fill="rgba(255,255,255,0.06)"/>
+  <g fill="#fff" opacity="0.1">
+    <path d="M20 122V108l32.0 -8 32.0 8V122Z"/>
+    <path d="M92 122V108l24.0 -8 24.0 8V122Z"/>
+    <path d="M148 122V108l35.0 -8 35.0 8V122Z"/>
+    <path d="M226 122V108l27.0 -8 27.0 8V122Z"/>
+    <path d="M288 122V108l23.0 -8 23.0 8V122Z"/>
+    <path d="M836 108.3V94.3l9-6 9 6V108.3Z"/>
+    <path d="M856 110.1V90.1l9-6 9 6V110.1Z"/>
+    <path d="M876 112.3V98.3l9-6 9 6V112.3Z"/>
+    <path d="M896 96.7V76.7l9-6 9 6V96.7Z"/>
+    <path d="M916 99.5V85.5l9-6 9 6V99.5Z"/>
+    <path d="M936 102.4V82.4l9-6 9 6V102.4Z"/>
+    <path d="M956 87.6V73.6l9-6 9 6V87.6Z"/>
+    <path d="M976 91V71l9-6 9 6V91Z"/>
+    <path d="M996 94.6V80.6l9-6 9 6V94.6Z"/>
+    <path d="M1016 80.3V60.3l9-6 9 6V80.3Z"/>
+    <path d="M1036 84.2V70.2l9-6 9 6V84.2Z"/>
+    <path d="M1056 88.2V68.2l9-6 9 6V88.2Z"/>
+    <path d="M1096 78.6V58.6l9-6 9 6V78.6Z"/>
+    <path d="M1116 83.1V69.1l9-6 9 6V83.1Z"/>
+    <path d="M1136 69.6V49.6l9-6 9 6V69.6Z"/>
+    <path d="M1156 74.2V60.2l9-6 9 6V74.2Z"/>
+    <path d="M1176 78.9V58.9l9-6 9 6V78.9Z"/>
+    <path d="M1074 70.8V30.8l3-4V20.8q3-8 6 0V26.8l3 4V70.8Z"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M392 128Q600 -6 808 128" stroke="rgba(191,219,254,0.5)" stroke-width="3"/>
+    <path d="M412 128Q600 16 788 128" stroke="rgba(191,219,254,0.35)" stroke-width="2"/>
+    <path d="M420 54V111.2 M420 111.2V112 M444 54V98.7 M444 98.7V112 M468 54V88 M468 88V112 M492 54V79.1 M492 79.1V112 M516 54V71.9 M516 71.9V112 M540 54V66.6 M540 66.6V112 M564 54V63 M564 63V112 M588 54V61.2 M588 61.2V112 M612 54V61.2 M612 61.2V112 M636 54V63 M636 63V112 M660 54V66.6 M660 66.6V112 M684 54V71.9 M684 71.9V112 M708 54V79.1 M708 79.1V112 M732 54V88 M732 88V112 M756 54V98.7 M756 98.7V112 M780 54V111.2 M780 111.2V112" stroke="rgba(191,219,254,0.28)" stroke-width="1"/>
+    <path d="M348 54H852" stroke="rgba(191,219,254,0.55)" stroke-width="3"/>
+    <path d="M418 112H782" stroke="rgba(191,219,254,0.45)" stroke-width="2.5"/>
+    <path d="M352 54V128M366 54V128M834 54V128M848 54V128" stroke="rgba(191,219,254,0.4)" stroke-width="2"/>
+  </g>
+  <rect x="0" y="122" width="1200" height="18" fill="rgba(255,255,255,0.04)"/>
+  <path d="M0 133 Q12.5 130 25 133 T50 133 T75 133 T100 133 T125 133 T150 133 T175 133 T200 133 T225 133 T250 133 T275 133 T300 133 T325 133 T350 133 T375 133 T400 133 T425 133 T450 133 T475 133 T500 133 T525 133 T550 133 T575 133 T600 133 T625 133 T650 133 T675 133 T700 133 T725 133 T750 133 T775 133 T800 133 T825 133 T850 133 T875 133 T900 133 T925 133 T950 133 T975 133 T1000 133 T1025 133 T1050 133 T1075 133 T1100 133 T1125 133 T1150 133 T1175 133 T1200 133" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
+  <g fill="#fff" opacity="0.14">
+    <path d="M180 127q22 7 44 0l-6-5h-32Z"/>
+    <rect x="197" y="103" width="13" height="17" rx="1"/>
+    <path d="M560 127q22 7 44 0l-6-5h-32Z"/>
+    <rect x="577" y="103" width="13" height="17" rx="1"/>
+    <path d="M900 127q22 7 44 0l-6-5h-32Z"/>
+    <rect x="917" y="103" width="13" height="17" rx="1"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice">
+  <!-- Montjuic, Sagrada Familia, Torre Glories, W hotel, palms, sun, and the Mediterranean. Bottom band of the CHI 2026 hero. Decorative only; referenced from assets/css/style.css. -->
+  <circle cx="990" cy="78" r="42" fill="rgba(251,191,36,0.07)"/>
+  <circle cx="990" cy="78" r="27" fill="rgba(253,186,116,0.26)"/>
+  <path d="M0 140V98Q90 62 200 60Q300 60 380 102V140Z" fill="rgba(255,255,255,0.06)"/>
+  <path d="M168 61V51h6v4h6v-4h6v4h6v-4h6V61Z" fill="rgba(255,255,255,0.09)"/>
+  <g fill="#fff" opacity="0.08">
+    <rect x="360" y="110" width="28" height="30"/>
+    <rect x="392" y="118" width="22" height="22"/>
+    <rect x="418" y="102" width="30" height="38"/>
+    <rect x="452" y="114" width="24" height="26"/>
+    <rect x="480" y="106" width="28" height="34"/>
+    <rect x="512" y="120" width="24" height="20"/>
+    <rect x="540" y="100" width="28" height="40"/>
+    <rect x="572" y="112" width="28" height="28"/>
+    <rect x="604" y="106" width="22" height="34"/>
+    <rect x="760" y="110" width="26" height="30"/>
+    <rect x="790" y="116" width="28" height="24"/>
+    <rect x="822" y="104" width="24" height="36"/>
+    <rect x="850" y="118" width="26" height="22"/>
+    <rect x="940" y="108" width="24" height="32"/>
+    <rect x="968" y="114" width="28" height="26"/>
+    <rect x="1000" y="102" width="26" height="38"/>
+    <rect x="1030" y="118" width="30" height="22"/>
+    <rect x="1076" y="112" width="30" height="28"/>
+  </g>
+  <g fill="#fff" opacity="0.12">
+    <path d="M634 140L637 74Q642 50 647 74L650 140Z"/>
+    <path d="M650 140L653 60Q658 36 663 60L666 140Z"/>
+    <path d="M666 140L669 50Q674 26 679 50L682 140Z"/>
+    <path d="M700 140L703 50Q708 26 713 50L716 140Z"/>
+    <path d="M716 140L719 60Q724 36 729 60L732 140Z"/>
+    <path d="M732 140L735 74Q740 50 745 74L748 140Z"/>
+    <path d="M682 140L685 28Q691 4 697 28L700 140Z"/>
+    <rect x="634" y="100" width="114" height="40"/>
+  </g>
+  <path d="M688 6h6M691 3v6" stroke="rgba(251,146,60,0.55)" stroke-width="1.6"/>
+  <path d="M880 140V62Q880 28 902 28Q924 28 924 62V140Z" fill="rgba(255,255,255,0.1)"/>
+  <path d="M1112 140V60Q1134 54 1148 76V140Z" fill="rgba(255,255,255,0.09)"/>
+  <path d="M1048 122Q1051 104 1056 92" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="2.2"/>
+  <path d="M1056 92q-12-2-18 6M1056 92q-10-8-20-4M1056 92q2-10 12-12M1056 92q12-4 18 4M1056 92q10 2 14 10" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M1078 122Q1081 104 1086 92" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="2.2"/>
+  <path d="M1086 92q-12-2-18 6M1086 92q-10-8-20-4M1086 92q2-10 12-12M1086 92q12-4 18 4M1086 92q10 2 14 10" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="0" y="124" width="1200" height="16" fill="rgba(147,197,253,0.06)"/>
+  <path d="M0 130 Q12.5 127 25 130 T50 130 T75 130 T100 130 T125 130 T150 130 T175 130 T200 130 T225 130 T250 130 T275 130 T300 130 T325 130 T350 130 T375 130 T400 130 T425 130 T450 130 T475 130 T500 130 T525 130 T550 130 T575 130 T600 130 T625 130 T650 130 T675 130 T700 130 T725 130 T750 130 T775 130 T800 130 T825 130 T850 130 T875 130 T900 130 T925 130 T950 130 T975 130 T1000 130 T1025 130 T1050 130 T1075 130 T1100 130 T1125 130 T1150 130 T1175 130 T1200 130" fill="none" stroke="rgba(253,186,116,0.28)" stroke-width="1.2"/>
+</svg>
